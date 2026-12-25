@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25",
+  "adhans": [],
+  "duas": [
+    {
+      "id": "dua_day_saturday_abazar",
+      "titleAr": "دعاء يوم السبت",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alsbab.mp3",
+      "durationSec": 210,
+      "textAssetId": "dua_day_saturday"
+    },
+    {
+      "id": "dua_day_sunday_abazar",
+      "titleAr": "دعاء يوم الأحد",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alahed.mp3",
+      "durationSec": 294,
+      "textAssetId": "dua_day_sunday"
+    },
+    {
+      "id": "dua_day_monday_abazar",
+      "titleAr": "دعاء يوم الاثنين",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alasntin.mp3",
+      "durationSec": 456,
+      "textAssetId": "dua_day_monday"
+    },
+    {
+      "id": "dua_day_tuesday_abazar",
+      "titleAr": "دعاء يوم الثلاثاء",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alslasae.mp3",
+      "durationSec": 312,
+      "textAssetId": "dua_day_tuesday"
+    },
+    {
+      "id": "dua_day_wednesday_abazar",
+      "titleAr": "دعاء يوم الأربعاء",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alarbeae.mp3",
+      "durationSec": 264,
+      "textAssetId": "dua_day_wednesday"
+    },
+    {
+      "id": "dua_day_thursday_abazar",
+      "titleAr": "دعاء يوم الخميس",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-alkhamis.mp3",
+      "durationSec": 312,
+      "textAssetId": "dua_day_thursday"
+    },
+    {
+      "id": "dua_day_friday_abazar",
+      "titleAr": "دعاء يوم الجمعة",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1438/ayyam/dua-uom-aljomeh.mp3",
+      "durationSec": 270,
+      "textAssetId": "dua_day_friday"
+    },
+    {
+      "id": "dua_tawassul_abazar",
+      "titleAr": "دعاء التوسل",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/tawasul/abadhar-halwaji.mp3",
+      "durationSec": 1122,
+      "textAssetId": "dua_tawassul"
+    },
+    {
+      "id": "dua_kumayl_abazar",
+      "titleAr": "دعاء كميل",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1435/elaik-ashkou/dua-komeil.mp3",
+      "durationSec": 2532,
+      "textAssetId": "dua_kumayl"
+    },
+    {
+      "id": "dua_nudbah_abazar",
+      "titleAr": "دعاء الندبة",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1436/babollah/dua-alnodbeh.mp3",
+      "durationSec": 2646,
+      "textAssetId": "dua_nudbah"
+    },
+    {
+      "id": "dua_simat_abazar",
+      "titleAr": "دعاء السمات",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/abazar-halwaji/dea-alsmat-halwajei.mp3",
+      "durationSec": 1332,
+      "textAssetId": "dua_simat"
+    },
+    {
+      "id": "dua_iftitah_abazar",
+      "titleAr": "دعاء الافتتاح",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "SCHEDULED_OCCASION",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1439/orouj/dua-alafttah.mp3",
+      "durationSec": 1422,
+      "textAssetId": "dua_iftitah"
+    },
+    {
+      "id": "hadith_al_kisa_abazar",
+      "titleAr": "حديث الكساء",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1435/elaik-ashkou/hais-alkase.mp3",
+      "durationSec": 1176,
+      "textAssetId": "hadith_al_kisa"
+    },
+    {
+      "id": "dua_yastashir_abazar",
+      "titleAr": "دعاء يستشير",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1437/hayya-alal-doa/dua-ustshir.mp3",
+      "durationSec": 780,
+      "textAssetId": "dua_yastashir"
+    },
+    {
+      "id": "dua_mashlool_abazar",
+      "titleAr": "دعاء المشلول",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/abazar-halwaji/dou-almashlowl.mp3",
+      "durationSec": 1458,
+      "textAssetId": "dua_mashlool"
+    },
+    {
+      "id": "ziyarat_al_yasin_abazar",
+      "titleAr": "زيارة آل ياسين",
+      "reciterAr": "أباذر الحلواجي",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/al-retha/halwaji/1429/ziarat2/ziyarat-al-yasin.mp3",
+      "durationSec": 540,
+      "textAssetId": "ziyarat_al_yasin"
+    },
+    {
+      "id": "dua_sabah_maytham_altammar",
+      "titleAr": "دعاء الصباح",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/alsabah/alshikh-misam-altamar.mp3",
+      "durationSec": 876,
+      "textAssetId": "dua_sabah"
+    },
+    {
+      "id": "dua_day_saturday_maytham_altammar",
+      "titleAr": "دعاء يوم السبت",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/01-doa-yom-alsebat-altamar.mp3",
+      "durationSec": 144,
+      "textAssetId": "dua_day_saturday"
+    },
+    {
+      "id": "dua_day_sunday_maytham_altammar",
+      "titleAr": "دعاء يوم الأحد",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/02-doa-yom-alahad-altamar.mp3",
+      "durationSec": 258,
+      "textAssetId": "dua_day_sunday"
+    },
+    {
+      "id": "dua_day_monday_maytham_altammar",
+      "titleAr": "دعاء يوم الاثنين",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/03-doa-yom-alasnin-altamar.mp3",
+      "durationSec": 294,
+      "textAssetId": "dua_day_monday"
+    },
+    {
+      "id": "dua_day_tuesday_maytham_altammar",
+      "titleAr": "دعاء يوم الثلاثاء",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/04-doa-yom-alslasae-altamar.mp3",
+      "durationSec": 210,
+      "textAssetId": "dua_day_tuesday"
+    },
+    {
+      "id": "dua_day_wednesday_maytham_altammar",
+      "titleAr": "دعاء يوم الأربعاء",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/05-doa-yom-alarbaea-altamar.mp3",
+      "durationSec": 198,
+      "textAssetId": "dua_day_wednesday"
+    },
+    {
+      "id": "dua_day_thursday_maytham_altammar",
+      "titleAr": "دعاء يوم الخميس",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/06-doa-yom-alkhamis-altamar.mp3",
+      "durationSec": 192,
+      "textAssetId": "dua_day_thursday"
+    },
+    {
+      "id": "dua_day_friday_maytham_altammar",
+      "titleAr": "دعاء يوم الجمعة",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/alshikh-misam-altamar/07-doa-yom-aljomeh-altamar.mp3",
+      "durationSec": 222,
+      "textAssetId": "dua_day_friday"
+    },
+    {
+      "id": "dua_kumayl_maytham_altammar",
+      "titleAr": "دعاء كميل",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/kumail/09817-dea_kmyl.mp3",
+      "durationSec": 2052,
+      "textAssetId": "dua_kumayl"
+    },
+    {
+      "id": "dua_nudbah_maytham_altammar",
+      "titleAr": "دعاء الندبة",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/nodba/dea-alndbh-tammar.mp3",
+      "durationSec": 2376,
+      "textAssetId": "dua_nudbah"
+    },
+    {
+      "id": "dua_sabah_hussain_ghareeb",
+      "titleAr": "دعاء الصباح",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/alsabah/husein-gharib.mp3",
+      "durationSec": 666,
+      "textAssetId": "dua_sabah"
+    },
+    {
+      "id": "dua_ahd_hussain_ghareeb",
+      "titleAr": "دعاء العهد",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/husein-qarib/alaehd-qarib.mp3",
+      "durationSec": 520,
+      "textAssetId": "dua_ahd"
+    },
+    {
+      "id": "dua_day_saturday_hussain_ghareeb",
+      "titleAr": "دعاء يوم السبت",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALSabet/Doa-Yome_ALSabet%2832%29.mp3",
+      "durationSec": 144,
+      "textAssetId": "dua_day_saturday"
+    },
+    {
+      "id": "dua_day_sunday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الأحد",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALAhad/Doa-Yome_ALAhad%2826%29.mp3",
+      "durationSec": 222,
+      "textAssetId": "dua_day_sunday"
+    },
+    {
+      "id": "dua_day_tuesday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الثلاثاء",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALThalatha/Doa-Yome_ALThalatha%2825%29.mp3",
+      "durationSec": 222,
+      "textAssetId": "dua_day_tuesday"
+    },
+    {
+      "id": "dua_day_wednesday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الأربعاء",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALArbaa/Doa-Yome_ALArbaa%2826%29.mp3",
+      "durationSec": 192,
+      "textAssetId": "dua_day_wednesday"
+    },
+    {
+      "id": "dua_day_thursday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الخميس",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALKhamis/Doa-Yome_ALKhamis%2826%29.mp3",
+      "durationSec": 198,
+      "textAssetId": "dua_day_thursday"
+    },
+    {
+      "id": "dua_day_friday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الجمعة",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/daily-bm/Doa-Yome_ALJome/Doa-Yome_ALJome%2827%29.mp3",
+      "durationSec": 216,
+      "textAssetId": "dua_day_friday"
+    },
+    {
+      "id": "dua_tawassul_hussain_ghareeb",
+      "titleAr": "دعاء التوسل",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/husein-qarib/tavasol-qarib.mp3",
+      "durationSec": 1026,
+      "textAssetId": "dua_tawassul"
+    },
+    {
+      "id": "dua_kumayl_hussain_ghareeb",
+      "titleAr": "دعاء كميل",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/husein-qarib/komeil-qarib.mp3",
+      "durationSec": 2002,
+      "textAssetId": "dua_kumayl"
+    },
+    {
+      "id": "dua_simat_hussain_ghareeb",
+      "titleAr": "دعاء السمات",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/samat/04261-dea_alsmat.mp3",
+      "durationSec": 882,
+      "textAssetId": "dua_simat"
+    },
+    {
+      "id": "dua_iftitah_hussain_ghareeb",
+      "titleAr": "دعاء الافتتاح",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_OCCASION",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/aleftetah/dou-alafttah-qarib-3.mp3",
+      "durationSec": 1398,
+      "textAssetId": "dua_iftitah"
+    },
+    {
+      "id": "hadith_al_kisa_hussain_ghareeb",
+      "titleAr": "حديث الكساء",
+      "reciterAr": "حسين غريب",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/kesa/hadis-alkasae-qarib.mp3",
+      "durationSec": 792,
+      "textAssetId": "hadith_al_kisa"
+    },
+    {
+      "id": "ziyarat_al_yasin_hussain_ghareeb",
+      "titleAr": "زيارة آل ياسين",
+      "reciterAr": "حسين غريب",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/doaa/ziarat/ziarat-aal-yasin/04922-zyarh_al_yasyn.mp3",
+      "durationSec": 402,
+      "textAssetId": "ziyarat_al_yasin"
+    },
+    {
+      "id": "dua_sabah_abdulhai_qambar",
+      "titleAr": "دعاء الصباح",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/alsabah/dou-alsabah.mp3",
+      "durationSec": 684,
+      "textAssetId": "dua_sabah"
+    },
+    {
+      "id": "dua_ahd_abdulhai_qambar",
+      "titleAr": "دعاء العهد",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/ahd/dou-alahed.mp3",
+      "durationSec": 528,
+      "textAssetId": "dua_ahd"
+    },
+    {
+      "id": "ziyarat_ashura_abdulhai_qambar",
+      "titleAr": "زيارة عاشوراء",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/doaa/ziarat/ziarat-ashura/Ziarate-Ashora%2840%29.mp3",
+      "durationSec": 846,
+      "textAssetId": "dua_fallback_core"
+    },
+    {
+      "id": "dua_tawassul_abdulhai_qambar",
+      "titleAr": "دعاء التوسل",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/tawasul/abdolhay-al-qambar.mp3",
+      "durationSec": 1272,
+      "textAssetId": "dua_tawassul"
+    },
+    {
+      "id": "dua_kumayl_abdulhai_qambar",
+      "titleAr": "دعاء كميل",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/kumail/doaa-kumail-abed-alhai-al-qomber.mp3",
+      "durationSec": 1758,
+      "textAssetId": "dua_kumayl"
+    },
+    {
+      "id": "dua_nudbah_abdulhai_qambar",
+      "titleAr": "دعاء الندبة",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/nodba/dea-alndbh-qamber.mp3",
+      "durationSec": 2370,
+      "textAssetId": "dua_nudbah"
+    },
+    {
+      "id": "dua_iftitah_abdulhai_qambar",
+      "titleAr": "دعاء الافتتاح",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_OCCASION",
+      "url": "https://static.rafed.net/MP3Files/doaa/adeeye/aleftetah/Aleftetah-48.mp3",
+      "durationSec": 1278,
+      "textAssetId": "dua_iftitah"
+    },
+    {
+      "id": "ziyarat_al_yasin_abdulhai_qambar",
+      "titleAr": "زيارة آل ياسين",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "ROTATION_POOL",
+      "url": "https://static.rafed.net/MP3Files/doaa/ziarat/ziarat-aal-yasin/Ziarate-AlYasin%2845%29.mp3",
+      "durationSec": 444,
+      "textAssetId": "ziyarat_al_yasin"
+    },
+    {
+      "id": "dua_ahd_maytham_altammar",
+      "titleAr": "دعاء العهد",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_ahd.m4a",
+      "durationSec": 548,
+      "textAssetId": "dua_ahd"
+    },
+    {
+      "id": "dua_faraj_maytham_altammar",
+      "titleAr": "دعاء الفرج",
+      "reciterAr": "ميثم التمار",
+      "category": "POST_ADHAN",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_faraj.m4a",
+      "durationSec": 205,
+      "textAssetId": "dua_faraj"
+    },
+    {
+      "id": "ziyarat_ashura_maytham_altammar",
+      "titleAr": "زيارة عاشوراء",
+      "reciterAr": "ميثم التمار",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/ziyarat_ashura.m4a",
+      "durationSec": 1038,
+      "textAssetId": "dua_fallback_core"
+    },
+    {
+      "id": "dua_tawassul_maytham_altammar",
+      "titleAr": "دعاء التوسل",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_tawassul.m4a",
+      "durationSec": 1702,
+      "textAssetId": "dua_tawassul"
+    },
+    {
+      "id": "dua_simat_maytham_altammar",
+      "titleAr": "دعاء السمات",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_simat.m4a",
+      "durationSec": 1006,
+      "textAssetId": "dua_simat"
+    },
+    {
+      "id": "dua_iftitah_maytham_altammar",
+      "titleAr": "دعاء الافتتاح",
+      "reciterAr": "ميثم التمار",
+      "category": "SCHEDULED_OCCASION",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_iftitah.m4a",
+      "durationSec": 2292,
+      "textAssetId": "dua_iftitah"
+    },
+    {
+      "id": "dua_yastashir_maytham_altammar",
+      "titleAr": "دعاء يستشير",
+      "reciterAr": "ميثم التمار",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/maytham_altammar/dua_yastashir.m4a",
+      "durationSec": 678,
+      "textAssetId": "dua_yastashir"
+    },
+    {
+      "id": "dua_faraj_hussain_ghareeb",
+      "titleAr": "دعاء الفرج",
+      "reciterAr": "حسين غريب",
+      "category": "POST_ADHAN",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/dua_faraj.m4a",
+      "durationSec": 87,
+      "textAssetId": "dua_faraj"
+    },
+    {
+      "id": "ziyarat_ashura_hussain_ghareeb",
+      "titleAr": "زيارة عاشوراء",
+      "reciterAr": "حسين غريب",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/ziyarat_ashura.m4a",
+      "durationSec": 879,
+      "textAssetId": "dua_fallback_core"
+    },
+    {
+      "id": "dua_day_monday_hussain_ghareeb",
+      "titleAr": "دعاء يوم الاثنين",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/dua_day_monday.m4a",
+      "durationSec": 297,
+      "textAssetId": "dua_day_monday"
+    },
+    {
+      "id": "dua_nudbah_hussain_ghareeb",
+      "titleAr": "دعاء الندبة",
+      "reciterAr": "حسين غريب",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/dua_nudbah.m4a",
+      "durationSec": 1774,
+      "textAssetId": "dua_nudbah"
+    },
+    {
+      "id": "dua_yastashir_hussain_ghareeb",
+      "titleAr": "دعاء يستشير",
+      "reciterAr": "حسين غريب",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/dua_yastashir.m4a",
+      "durationSec": 586,
+      "textAssetId": "dua_yastashir"
+    },
+    {
+      "id": "dua_mashlool_hussain_ghareeb",
+      "titleAr": "دعاء المشلول",
+      "reciterAr": "حسين غريب",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/hussain_ghareeb/dua_mashlool.m4a",
+      "durationSec": 1098,
+      "textAssetId": "dua_mashlool"
+    },
+    {
+      "id": "dua_faraj_abdulhai_qambar",
+      "titleAr": "دعاء الفرج",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "POST_ADHAN",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_faraj.m4a",
+      "durationSec": 187,
+      "textAssetId": "dua_faraj"
+    },
+    {
+      "id": "dua_day_saturday_abdulhai_qambar",
+      "titleAr": "دعاء يوم السبت",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_saturday.m4a",
+      "durationSec": 151,
+      "textAssetId": "dua_day_saturday"
+    },
+    {
+      "id": "dua_day_sunday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الأحد",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_sunday.m4a",
+      "durationSec": 201,
+      "textAssetId": "dua_day_sunday"
+    },
+    {
+      "id": "dua_day_monday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الاثنين",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_monday.m4a",
+      "durationSec": 282,
+      "textAssetId": "dua_day_monday"
+    },
+    {
+      "id": "dua_day_tuesday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الثلاثاء",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_tuesday.m4a",
+      "durationSec": 198,
+      "textAssetId": "dua_day_tuesday"
+    },
+    {
+      "id": "dua_day_wednesday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الأربعاء",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_wednesday.m4a",
+      "durationSec": 184,
+      "textAssetId": "dua_day_wednesday"
+    },
+    {
+      "id": "dua_day_thursday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الخميس",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_thursday.m4a",
+      "durationSec": 190,
+      "textAssetId": "dua_day_thursday"
+    },
+    {
+      "id": "dua_day_friday_abdulhai_qambar",
+      "titleAr": "دعاء يوم الجمعة",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_DAILY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_day_friday.m4a",
+      "durationSec": 178,
+      "textAssetId": "dua_day_friday"
+    },
+    {
+      "id": "dua_simat_abdulhai_qambar",
+      "titleAr": "دعاء السمات",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "SCHEDULED_WEEKLY",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_simat.mp3",
+      "durationSec": 1006,
+      "textAssetId": "dua_simat"
+    },
+    {
+      "id": "hadith_al_kisa_abdulhai_qambar",
+      "titleAr": "حديث الكساء",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/hadith_al_kisa.mp3",
+      "durationSec": 770,
+      "textAssetId": "hadith_al_kisa"
+    },
+    {
+      "id": "dua_mashlool_abdulhai_qambar",
+      "titleAr": "دعاء المشلول",
+      "reciterAr": "عبد الحي آل قمبر",
+      "category": "ROTATION_POOL",
+      "url": "https://raw.githubusercontent.com/MoHAT1/dua-audio/main/abdulhai_qambar/dua_mashlool.m4a",
+      "durationSec": 978,
+      "textAssetId": "dua_mashlool"
+    }
+  ]
+}
